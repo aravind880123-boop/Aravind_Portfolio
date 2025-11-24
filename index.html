@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aravind's Portfolio</title>
+  <meta name="description" content="Portfolio of Aravind - projects, skills and contact.">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#071023 0%,var(--bg) 100%);color:#e6eef6;-webkit-font-smoothing:antialiased}
+    header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;max-width:1100px;margin:0 auto}
+    .brand{display:flex;gap:.75rem;align-items:center}
+    .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021022}
+    nav a{color:var(--muted);text-decoration:none;margin-left:1rem;font-weight:600}
+    .container{max-width:1100px;margin:2rem auto;padding:0 1.25rem}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03);padding:1.25rem;border-radius:12px}
+    h1{font-size:2.1rem;margin:.2rem 0}
+    p.lead{color:var(--muted);margin-top:0}
+    .skills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+    .chip{background:#071428;padding:.35rem .6rem;border-radius:999px;border:1px solid rgba(255,255,255,0.03);font-weight:600;color:var(--muted);font-size:.85rem}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1rem}
+    footer{max-width:1100px;margin:2.5rem auto;padding:0 1.25rem;color:var(--muted);font-size:.9rem}
+    a.cta{display:inline-block;background:var(--accent);color:#021022;padding:.55rem .8rem;border-radius:8px;font-weight:700;text-decoration:none}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}nav a{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>
+        <div style="font-weight:700">Aravind</div>
+        <div style="font-size:.85rem;color:var(--muted)">Frontend & Web Developer</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/aravind880123-boop" target="_blank" rel="noopener" style="margin-left:1rem">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1>Hello — I'm Aravind</h1>
+        <p class="lead">I build accessible, performant web experiences. I enjoy turning ideas into products and learning new technologies along the way.</p>
+
+        <div class="skills" aria-hidden="false">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+        </div>
+
+        <div style="margin-top:1rem">
+          <a class="cta" href="#projects">View projects</a>
+          <a href="https://github.com/aravind880123-boop" target="_blank" rel="noopener" style="margin-left:.75rem;color:var(--muted);text-decoration:underline">GitHub profile</a>
+        </div>
+      </div>
+
+      <aside class="card" aria-label="contact and quick links">
+        <h3 style="margin:0 0 .5rem 0">Contact</h3>
+        <p style="margin:0;color:var(--muted)">Email: <a href="mailto:hello@aravind.dev" style="color:var(--accent);text-decoration:none">hello@aravind.dev</a> (replace with your email)</p>
+
+        <hr style="margin:1rem 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+        <h4 style="margin:0 0 .5rem 0">Quick links</h4>
+        <ul style="margin:.25rem 0 0 1rem;color:var(--muted)">
+          <li><a href="#about" style="color:var(--accent)">About</a></li>
+          <li><a href="#projects" style="color:var(--accent)">Projects</a></li>
+          <li><a href="https://github.com/aravind880123-boop" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="projects" style="margin-top:1.5rem">
+      <h2 style="margin:.25rem 0">Selected projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3 style="margin:0 .0 .35rem 0">Project One</h3>
+          <p style="margin:0;color:var(--muted)">Short description of project one. Link to the repo or live demo.</p>
+          <div style="margin-top:.6rem"><a href="#" style="color:var(--accent)">View project</a></div>
+        </article>
+
+        <article class="card">
+          <h3 style="margin:0 .0 .35rem 0">Project Two</h3>
+          <p style="margin:0;color:var(--muted)">Short description of project two.</p>
+          <div style="margin-top:.6rem"><a href="#" style="color:var(--accent)">View project</a></div>
+        </article>
+
+        <article class="card">
+          <h3 style="margin:0 .0 .35rem 0">Project Three</h3>
+          <p style="margin:0;color:var(--muted)">Short description of project three.</p>
+          <div style="margin-top:.6rem"><a href="#" style="color:var(--accent)">View project</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:1.5rem">
+      <h2 style="margin:.25rem 0">About</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted)">I'm a developer focused on building clean, maintainable front-end applications. I care about performance, accessibility, and great UX. This portfolio is a starting point — add projects and contact details to personalize it.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:1.5rem">
+      <h2 style="margin:.25rem 0">Get in touch</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted)">Feel free to reach out via <a href="https://github.com/aravind880123-boop" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a> or email.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;padding:0 1.25rem">
+      <p style="margin:0">© <span id="yr"></span> Aravind — Built with ❤️ · <a href="https://github.com/aravind880123-boop/Aravind_Portfolio" target="_blank" rel="noopener" style="color:var(--accent)">Source</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
